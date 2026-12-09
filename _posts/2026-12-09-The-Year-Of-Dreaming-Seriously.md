@@ -9,6 +9,9 @@
 
   I was also invited to speak on the topic of game development and community at the **PHL Gaming Conference** this year. I told everyone to just keep making things. I did my best to set my ego aside and admit how my failures have been more instructive than my successes. I think that this is true in most fields. Wouldn't we all learn more if people publicized what they did wrong and what they learned from it, rather than presenting our lives as a shiny but indistinct succession of unmitigated triumphs?
 
+  
+It just feels great to be doing all this. I feel like I'm achieving something everyday. Sometimes it still feels like I'm just chasing dreams, but at least I'm serious about it! Slowly but surely, my dreams are becoming a reality.
+
 # Here are my early 2027 New Years Resolutions:
 
 ## *Promote introductory learning for prospective game developers, emphasizing the value of cognition over automation* **(Just do it the hard way!!)**  
