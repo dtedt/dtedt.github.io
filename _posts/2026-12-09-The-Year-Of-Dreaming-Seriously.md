@@ -35,7 +35,7 @@ It just feels great to be doing all this. I feel like I'm achieving something ev
   I need to build an airtight system for rapidly assembling my resume. I started the process this year by creating a git repo specifically for my resumes, cover letters and job search notes, but it's not enough. Applying for work is a full-time job, and in 2027 I will make sure I am always prepared to demonstrate my efficacy as a producer and community manager. This means replacing embarrassing old portfolio pieces with shiny new ones, logging into LinkedIn occasionally (yuck!) and building my relationships with contacts in the industry. I'm learning a lot from Mirko Minenza's [Playhire Career Lab](https://careerlab.playhire.io/), which I recommend highly. He's a great games industry recruiter, and I take his advice pretty seriously.
   
 ## *Post here more often*
-  I really like writing these, and it helps to be able to look back at my previous posts to remember where my head was at.
+  I really like writing these, and it helps to be able to look back at my previous posts to remember where my head was at, because sometimes it's hard to keep up with everything I want to do!
 
 Okay, back to the holiday grind. Season's Greetings!
 
