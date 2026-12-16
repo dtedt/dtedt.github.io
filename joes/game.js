@@ -61,7 +61,7 @@ const textNodes = [
   },
   {
     id: 3,
-    text: 'You are a veteran agent of the British security services. You have one week to prevent a terrorist attack in London.'
+    text: 'You are a veteran agent of the British security services. You have one week to prevent a terrorist attack in London.',
     options: [
       {
         text: 'OK.',
@@ -71,7 +71,7 @@ const textNodes = [
   },
   {
     id: 3,
-    text: 'You are a veteran agent of the British security services. You have one week to prevent a terrorist attack in London.'
+    text: 'You are a veteran agent of the British security services. You have one week to prevent a terrorist attack in London.',
     options: [
       {
         text: 'OK.',
@@ -91,7 +91,7 @@ const textNodes = [
   },
   {
     id: 5,
-    text: 'Turn ordinary people into assets. Collect whatever intelligence you can. Ascertain the terrorists plot, discover how they intend to carry it out and mobilize your new team to stop them.'
+    text: 'Turn ordinary people into assets. Collect whatever intelligence you can. Ascertain the terrorists plot, discover how they intend to carry it out and mobilize your new team to stop them.',
     options: [
       {
         text: 'Lets do it.',
