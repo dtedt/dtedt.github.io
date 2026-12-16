@@ -159,22 +159,18 @@ const textNodes = [
       },
       {
         text: 'You didnt answer my question...',
-        nextText: 9002
+        nextText: 9003
       }
     ]
   },
   {
-    id: 9002,
+    id: 9003,
     text: 'Trust no one. Use everyone.',
     options: [
       {
         text: 'OK, geez, let me look at that dossier.',
         nextText: 6001
       },
-      {
-        text: 'You didnt answer my question...',
-        nextText: 9002
-      }
     ]
   },
 ]
