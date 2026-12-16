@@ -1,13 +1,19 @@
 const game = document.querySelector("#game");
+const textElement = document.getElementById('text')
+const optionButtonsElement = document.getElementById('optionButtons');
 let current = 1
-document.addEventListener("DOMContentLoaded", render);
+// document.addEventListener("DOMContentLoaded", render);
+let state = {}
+
 
 function startGame() {
+  state = {}
   showTextNode(current)
 }
 
 function showTextNode(textNodeIndex) {
-
+  const textNode = textNodes.find(textNode => textNode.id === textNodeIndex)
+  textElement.innerText = textNode.text
 }
 
 const textNodes = [
