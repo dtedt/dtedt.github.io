@@ -1,6 +1,6 @@
 const game = document.querySelector("#game");
 const textElement = document.getElementById('text')
-const optionButtonsElement = document.getElementById('optionButtons');
+const optionButtonsElement = document.getElementById('option-buttons');
 let current = 1
 // document.addEventListener("DOMContentLoaded", render);
 let state = {}
