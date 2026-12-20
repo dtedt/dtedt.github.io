@@ -58,6 +58,7 @@ const Occupations = [
     employer: 'Port'
   },
 ]
+let remaining_occ = Occupations
 
 const Temperaments = [
   {
@@ -134,10 +135,12 @@ const Temperaments = [
   },
 ]
 
-const vis_temps = Temperaments.filter(temp => temp.active === true);
+
+const vis_temps = Temperaments.filter(temp => temp.visible === true);
+let remaining_vistemps = vis_temps
 
 const names = [ 'Tom Garrity', 'Gene Parmasean', 'River Cartwright', 'Tony Nakamoto', 'Gina Gershon', 'Dolly Parton']
-
+let remaining_names = names
 
 function generateAssets() {
   // randomly select one key from Occupations
@@ -147,10 +150,14 @@ function generateAssets() {
   // add up score points. lower score means higher trustworthiness.
   assets.forEach(element => {
     console.log("working")
-    element.name = names[Math.floor(Math.random * names.length)]
-    element.occupation = Occupations[Math.floor(Math.random * Occupations.length)].job
-    element.employer = Occupations[Math.floor(Math.random * Occupations.length)].employer
-    element.temp_A = vis_temps[Math.floor(Math.random * vis_temps.length)]
+    element.name = remaining_names[Math.floor(Math.random() * remaining_names.length)]
+    remaining_names = remaining_names.filter(item => item !== element.name)
+    let career = remaining_occ[Math.floor(Math.random() * Occupations.length)]
+    element.occupation = career.job
+    element.employer = career.employer
+    remaining_occ = remaining_occ.filter(career)
+    element.temp_A = remaining_vistemps[Math.floor(Math.random() * remaining_vistemps.length)]
+    remaining_vistemps = remaining_vistemps.filter(item => item !== element.temp_A)
   })
 }
 console.log("started")
